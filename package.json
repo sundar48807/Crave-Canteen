@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "dev": "cd cravecanteen && npm run dev",
+    "build": "cd cravecanteen && npm run build",
+    "preview": "cd cravecanteen && npm run preview"
+  },
+  "dependencies": {
+    "request": "^2.88.2"
+  }
+}
